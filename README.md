@@ -44,8 +44,6 @@ A Hugging Face token is optional. To use one, add `HF_TOKEN=your-token` to `.ven
 | --- | --- |
 | `book-recommender-guide.ipynb` | The full pipeline with an explanation of each step |
 | `data-exploration.ipynb` | Exploration notebook written while following the tutorial |
-| `data-exploration.py` | First data loading script |
-| `issue-matcher/` | A follow-on project that matches new contributors to open GitHub issues (work in progress) |
 
 ## Data and credits
 

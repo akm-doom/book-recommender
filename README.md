@@ -50,4 +50,3 @@ A Hugging Face token is optional. To use one, add `HF_TOKEN=your-token` to `.ven
 ## Data and credits
 
 - Dataset: [7k Books with Metadata](https://www.kaggle.com/datasets/dylanjcastillo/7k-books-with-metadata) on Kaggle. The data is not included in this repository; the notebook downloads it.
-- Based on the tutorial: **ADD THE VIDEO TITLE, AUTHOR AND LINK HERE**

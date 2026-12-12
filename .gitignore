@@ -1,0 +1,11 @@
+.env
+.venv/
+.idea/
+.vscode/
+.DS_Store
+*.csv
+tagged_description.txt
+cover-not-found.png
+cache/
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,16 @@
+kagglehub[pandas-datasets]
+pandas
+seaborn
+matplotlib
+python-dotenv
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+transformers
+gradio==6.33.0
+httpx==0.28.1
+scikit-learn
+requests
+ipykernel
